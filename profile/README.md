@@ -28,6 +28,7 @@ cannot answer it that way.
 | [`modfloor`](https://github.com/go-fleettools/modfloor) | The Go toolchain floor a module **declares**, against the floor a fix **requires**: read from the published `go.mod`, where a consumer reads it. |
 | [`fuzzrun`](https://github.com/go-fleettools/fuzzrun) | Run every Go fuzz target of a module, in parallel within a load budget, and report crashers with the corpus file that reproduces them. |
 | [`buildstamp`](https://github.com/go-fleettools/buildstamp) | The Go build information of any binary, **WebAssembly included**, and a refusal for one built from a modified tree. `debug/buildinfo` reads ELF, Mach-O, PE, XCOFF and Plan 9 and answers `unrecognized file format` for a `.wasm`; the go command writes the same text into every binary, between two sentinels, so one reader works for every format. |
+| [`offload`](https://github.com/go-fleettools/offload) | Run `go test`, fuzz, bench and build on a shared remote host instead of the workstation, pinned to idle physical cores (4 always kept free) so concurrent runs never share one. |
 
 ## Thirty of the 53 commands in `fleettools`
 
